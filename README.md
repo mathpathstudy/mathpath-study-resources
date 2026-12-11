@@ -24,6 +24,7 @@ No sign-up, no paywall. This repository collects printable formula sheets and wo
   - Listed on MERLOT: https://www.merlot.org/merlot/viewMaterial.htm?id=824242134
 - [Grade 9 Parabolas and Vertex Form](worksheets.md#grade-9-parabolas-and-vertex-form) — 203 problems (Easy 71 / Medium 67 / Hard 65), vertex form, completing the square, and optimisation. Online practice: https://mathpath.study/en/worksheets/grade-9/parabolas-and-vertex-form/
   - PDF (student + answer key) on Internet Archive: https://archive.org/details/mathpath-grade-9-parabolas-vertex-form
+  - Listed on MERLOT: https://www.merlot.org/merlot/viewMaterial.htm?id=824242135
 
 ## Licence
 
